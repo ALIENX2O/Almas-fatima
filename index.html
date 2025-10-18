@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almas Fatima - Full Stack Developer, SEO Expert & Graphic Designer</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* Custom Styles for a Professional Look */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0d0a18; /* Dark Blue-Gray Background */
+            color: #E5E7EB; /* Light Gray Text */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .accent-color {
+            color: #23b5f4; /* A vibrant light blue */
+        }
+        .bg-accent {
+            background-color: #38BDF8;
+        }
+        .border-accent {
+            border-color: #38BDF8;
+        }
+        .skill-card {
+            background-color: #1F2937;
+            border: 1px solid #374151;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .form-input {
+            background-color: #374151;
+            border: 1px solid #4B5563;
+            color: #E5E7EB;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #38BDF8;
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.3);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-gray-900 shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold accent-color">
+                <a href="#">Almas Fatima</a>
+            </div>
+            <div class="hidden md:flex space-x-6 text-lg">
+                <a href="#about" class="hover:text-sky-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-sky-400 transition-colors">Skills</a>
+                <a href="#portfolio" class="hover:text-sky-400 transition-colors">Portfolio</a>
+                <a href="#contact" class="hover:text-sky-400 transition-colors">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-white focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#about" class="block py-2 px-4 text-sm hover:bg-gray-700">About</a>
+            <a href="#skills" class="block py-2 px-4 text-sm hover:bg-gray-700">Skills</a>
+            <a href="#portfolio" class="block py-2 px-4 text-sm hover:bg-gray-700">Portfolio</a>
+            <a href="#contact" class="block py-2 px-4 text-sm hover:bg-gray-700">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <section id="hero" class="flex flex-col md:flex-row items-center justify-between min-h-screen text-center md:text-left">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-4">
+                    Hi, I'm <span class="accent-color">Almas Fatima</span>
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-semibold text-gray-300 mb-8">
+                    Full Stack Developer | SEO Expert | Graphic Designer
+                </h2>
+                <p class="text-lg text-gray-400 mb-10 max-w-xl mx-auto md:mx-0">
+                    I build beautiful and functional digital experiences where technology meets creativity. By blending expert full-stack development with strategic SEO and compelling graphic design, I transform complex ideas into impactful, real-world solutions.
+                </p>
+                <a href="#contact" class="bg-sky-500 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-sky-600 transition-transform transform hover:scale-105">
+                    Get In Touch
+                </a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-sky-500 shadow-2xl">
+                    <img src="portfolio image.jfif" alt="Almas Fatima" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-700 my-20">
+
+        <section id="about" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12">About <span class="accent-color">Me</span></h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-2/3 text-lg text-gray-300 space-y-6 leading-relaxed">
+                    <p>
+                        As a multifaceted digital professional, I operate at the intersection of technology, marketing, and design. As a **Full Stack Developer**, I am passionate about engineering modern, efficient, and scalable web applications. From crafting intuitive user interfaces on the frontend to architecting robust and secure systems on the backend, I approach every project as an opportunity to build something exceptional and solve real-world problems through code.
+                    </p>
+                    <p>
+                        Beyond development, I am a seasoned **SEO Expert**. I understand that a brilliant website is only effective if it reaches its target audience. Leveraging cutting-edge SEO strategies—including technical SEO, keyword research, and content optimization—I help businesses achieve top search engine rankings, driving organic traffic and ensuring maximum online visibility in a crowded digital landscape.
+                    </p>
+                    <p>
+                        My creative drive extends to **Graphic Design**, where I specialize in creating compelling visual identities for brands. From logo design and brand strategy to marketing collateral, my goal is to produce visuals that are not only aesthetically pleasing but also purposeful and effective. This unique combination of development, SEO, and design allows me to deliver holistic and successful digital solutions from concept to completion.
+                    </p>
+                </div>
+                <div class="md:w-1/3 flex justify-center">
+                     <div class="w-60 h-60 rounded-lg bg-gray-800 flex items-center justify-center shadow-lg transform -rotate-6">
+                        <i class="fas fa-layer-group text-9xl text-sky-500"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-700 my-20">
+
+        <section id="skills" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-4">My Technical <span class="accent-color">Expertise</span></h2>
+            <p class="text-center text-gray-400 text-lg mb-16">A snapshot of the technologies and tools I master.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="skill-card p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 accent-color">Frontend Development</h3>
+                    <p class="text-gray-400 mb-4">Building responsive, interactive, and user-friendly interfaces.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><i class="fab fa-html5 text-xl text-orange-500 mr-3"></i> HTML5</li>
+                        <li class="flex items-center"><i class="fab fa-css3-alt text-xl text-blue-500 mr-3"></i> CSS3</li>
+                        <li class="flex items-center"><i class="fab fa-js text-xl text-yellow-400 mr-3"></i> JavaScript (ES6+)</li>
+                        <li class="flex items-center"><i class="fab fa-bootstrap text-xl text-purple-500 mr-3"></i> Bootstrap</li>
+                        <li class="flex items-center"><i class="fas fa-wind text-xl text-cyan-400 mr-3"></i> Tailwind CSS</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 accent-color">Backend Development</h3>
+                    <p class="text-gray-400 mb-4">Developing robust server-side logic, APIs, and architecture.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><i class="fab fa-node-js text-xl text-green-500 mr-3"></i> Node.js</li>
+                        <li class="flex items-center"><i class="fas fa-server text-xl text-gray-400 mr-3"></i> Express.js</li>
+                        <li class="flex items-center"><i class="fab fa-python text-xl text-blue-400 mr-3"></i> Python</li>
+                        <li class="flex items-center"><i class="fab fa-php text-xl text-indigo-400 mr-3"></i> PHP</li>
+                        <li class="flex items-center"><i class="fas fa-cogs text-xl text-gray-300 mr-3"></i> RESTful API Design</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 accent-color">Databases</h3>
+                    <p class="text-gray-400 mb-4">Managing and modeling data with both SQL and NoSQL databases.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><i class="fas fa-database text-xl text-green-400 mr-3"></i> MongoDB</li>
+                        <li class="flex items-center"><i class="fas fa-database text-xl text-orange-400 mr-3"></i> SQL (MySQL, PostgreSQL)</li>
+                        <li class="flex items-center"><i class="fas fa-fire text-xl text-yellow-500 mr-3"></i> Firebase</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 accent-color">Security & Authentication</h3>
+                    <p class="text-gray-400 mb-4">Implementing secure applications and protecting user data.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><i class="fas fa-shield-alt text-xl text-red-500 mr-3"></i> Helmet.js (HTTP Headers)</li>
+                        <li class="flex items-center"><i class="fas fa-key text-xl text-purple-400 mr-3"></i> JSON Web Tokens (JWT)</li>
+                        <li class="flex items-center"><i class="fas fa-lock text-xl text-teal-400 mr-3"></i> Bcrypt.js (Hashing)</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 accent-color">Other Languages & Tools</h3>
+                     <p class="text-gray-400 mb-4">Versatile skills for various programming challenges.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><i class="fas fa-laptop-code text-xl text-gray-300 mr-3"></i> C++</li>
+                        <li class="flex items-center"><i class="fab fa-git-alt text-xl text-red-400 mr-3"></i> Git & GitHub</li>
+                        <li class="flex items-center"><i class="fab fa-docker text-xl text-blue-500 mr-3"></i> Docker (Basic)</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 accent-color">Professional Skills</h3>
+                    <p class="text-gray-400 mb-4">Core competencies beyond coding for comprehensive project success.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><i class="fas fa-search-dollar text-xl text-green-400 mr-3"></i> Advanced SEO Strategy</li>
+                        <li class="flex items-center"><i class="fas fa-palette text-xl text-pink-400 mr-3"></i> Graphic Design & Branding</li>
+                        <li class="flex items-center"><i class="fas fa-object-group text-xl text-yellow-400 mr-3"></i> UI/UX Principles</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="border-gray-700 my-20">
+
+        <section id="portfolio" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-16">My <span class="accent-color">Work</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="skill-card rounded-lg overflow-hidden group">
+                    <img src="https://via.placeholder.com/600x400/1F2937/38BDF8?text=Project+One" alt="Project 1" class="w-full h-48 object-cover group-hover:scale-105 transition-transform">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 accent-color">Enterprise E-commerce Platform</h3>
+                        <p class="text-gray-400 mb-4">A full-featured e-commerce website built with the MERN stack, featuring secure payment gateway integration, advanced product filtering, and an intuitive admin dashboard.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">React</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">Node.js</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">MongoDB</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">JWT</span>
+                        </div>
+                        <a href="#" class="text-sky-400 hover:underline font-semibold">View Project &rarr;</a>
+                    </div>
+                </div>
+                
+                <div class="skill-card rounded-lg overflow-hidden group">
+                    <img src="https://via.placeholder.com/600x400/1F2937/38BDF8?text=Project+Two" alt="Project 2" class="w-full h-48 object-cover group-hover:scale-105 transition-transform">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 accent-color">Corporate Website SEO Overhaul</h3>
+                        <p class="text-gray-400 mb-4">Executed a complete on-page and off-page SEO audit and implementation for a major client, resulting in a 200% increase in organic traffic and a 50% improvement in keyword rankings.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">SEO</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">Keyword Research</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">Analytics</span>
+                        </div>
+                        <a href="#" class="text-sky-400 hover:underline font-semibold">View Case Study &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="skill-card rounded-lg overflow-hidden group">
+                    <img src="https://via.placeholder.com/600x400/1F2937/38BDF8?text=Project+Three" alt="Project 3" class="w-full h-48 object-cover group-hover:scale-105 transition-transform">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 accent-color">Startup Branding & Identity</h3>
+                        <p class="text-gray-400 mb-4">Developed a complete brand identity for a new tech startup, including logo design, color palette, typography, and marketing materials to establish a strong market presence.</p>
+                         <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">Graphic Design</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">Adobe Illustrator</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2 py-1 rounded">Branding</span>
+                        </div>
+                        <a href="#" class="text-sky-400 hover:underline font-semibold">View Designs &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="border-gray-700 my-20">
+
+        <section id="contact" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-16">Contact <span class="accent-color">Me</span></h2>
+            <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-10 bg-gray-900 p-8 rounded-lg shadow-xl">
+                
+                <div class="md:w-1/3 space-y-6">
+                    <h3 class="text-2xl font-bold">Get In Touch</h3>
+                    <p class="text-gray-400">
+                        Have a project in mind or just want to connect? I'm always open to discussing new opportunities and collaborations. Feel free to reach out.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-phone accent-color text-xl"></i>
+                            <a href="tel:+923208148739" class="hover:text-sky-400">+92 320 8148739</a>
+                        </div>
+                         <div class="flex items-center gap-4">
+                            <i class="fab fa-linkedin accent-color text-xl"></i>
+                            <a href="https://www.linkedin.com/in/almas-fatima-5b51b3383/" target="_blank" class="hover:underline">LinkedIn Profile</a>
+                        </div>
+                         <div class="flex items-center gap-4">
+                            <i class="fas fa-briefcase accent-color text-xl"></i> 
+                            <a href="https://www.freelancer.pk/u/elexabel?frm=elexabel&sb=t" target="_blank" class="hover:underline">Freelancer Profile</a>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-palette accent-color text-xl"></i>
+                            <a href="https://www.fiverr.com/s/Eg1685e" target="_blank" class="hover:underline">Fiverr Gigs</a>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-arrow-up accent-color text-xl"></i>
+                            <a href="https://www.upwork.com/freelancers/~01f5fe0e0e80f1640c?mp_source=share" target="_blank" class="hover:underline">Upwork Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-2/3">
+                    <form action="#" method="POST">
+                        <div class="flex flex-col md:flex-row gap-4 mb-4">
+                            <input type="text" name="name" placeholder="Your Name" class="w-full form-input px-4 py-2 rounded-md" required>
+                            <input type="email" name="email" placeholder="Your Email" class="w-full form-input px-4 py-2 rounded-md" required>
+                        </div>
+                        <div class="mb-4">
+                            <input type="text" name="subject" placeholder="Subject" class="w-full form-input px-4 py-2 rounded-md" required>
+                        </div>
+                        <div class="mb-4">
+                            <textarea name="message" rows="5" placeholder="Your Message" class="w-full form-input px-4 py-2 rounded-md" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-sky-500 text-white font-bold py-3 px-6 rounded-md hover:bg-sky-600 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800 py-6">
+        <div class="container mx-auto text-center text-gray-400">
+            <p>&copy; 2025 Almas Fatima. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
